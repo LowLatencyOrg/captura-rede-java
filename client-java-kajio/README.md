@@ -47,6 +47,21 @@ Os limites são carregados na inicialização e atualizados novamente a cada `mo
 
 ## Execucao
 
+Na pasta `client-java-kajio`, gere e execute o JAR com as dependências incluídas:
+
+```bash
+mvn clean package
+java -jar lowlatency-network-client-1.0.0.jar
+```
+
+O Maven gera o JAR ao lado de `config`, `src` e `target`. Por padrão, o cliente lê `config/application.properties` a partir do diretório de execução. Você também pode passar o caminho do arquivo como primeiro argumento:
+
+```bash
+java -jar lowlatency-network-client-1.0.0.jar /caminho/application.properties
+```
+
+### Execução via Maven
+
 Na raiz do projeto:
 
 ```bash
